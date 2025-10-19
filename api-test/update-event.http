@@ -1,0 +1,10 @@
+PUT http://localhost:8080/events/1
+Content-Type: application/json
+Authorization: eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJlbWFpbCI6InRlc3RAZ28uY29tIiwiZXhwIjoxNzYwODkyNTY3LCJ1c2VySWQiOjF9.PLgr6uf8Wa5igTXEuPPhjx6gp_mY2-5ih4uiIucTko4
+
+{
+    "Name": "Vegeta",
+    "Description": "DBZ Engineer",
+    "Location": "Japan",
+    "DateTime": "2025-10-10T15:30:09.000Z"
+}
