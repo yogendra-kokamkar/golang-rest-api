@@ -1,0 +1,23 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  namespace: golang
+  labels:
+    app: go-api-deploy
+  name: go-api-deploy
+spec:
+  replicas: 2
+  selector:
+    matchLabels:
+      app: go-api-deploy
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: go-api-deploy
+    spec:
+      containers:
+      - image: yogendrakokamkar/go-restapi:latest
+        name: go-restapi
+        resources: {}
+status: {}
